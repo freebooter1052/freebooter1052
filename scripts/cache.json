@@ -7,7 +7,7 @@
           "acSubmissionNum": [
             {
               "difficulty": "All",
-              "count": 249
+              "count": 251
             },
             {
               "difficulty": "Easy",
@@ -15,7 +15,7 @@
             },
             {
               "difficulty": "Medium",
-              "count": 64
+              "count": 66
             },
             {
               "difficulty": "Hard",
@@ -44,10 +44,10 @@
     }
   ],
   "github_activity": [
+    "\u2b50 Starred Marvisak/VIctory",
     "\ud83d\ude80 Pushed 5 commit(s) to freebooter1052/Adaptive-EvoMDT",
     "\ud83d\udd00 Merged PR in freebooter1052/Adaptive-EvoMDT",
     "\ud83d\udd00 Opened PR in freebooter1052/Adaptive-EvoMDT",
-    "\ud83d\ude80 Pushed 1 commit(s) to freebooter1052/Adaptive-EvoMDT",
     "\ud83d\ude80 Pushed 1 commit(s) to freebooter1052/Adaptive-EvoMDT"
   ]
 }
