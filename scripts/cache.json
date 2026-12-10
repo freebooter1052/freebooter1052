@@ -7,7 +7,7 @@
           "acSubmissionNum": [
             {
               "difficulty": "All",
-              "count": 261
+              "count": 262
             },
             {
               "difficulty": "Easy",
@@ -15,7 +15,7 @@
             },
             {
               "difficulty": "Medium",
-              "count": 74
+              "count": 75
             },
             {
               "difficulty": "Hard",
@@ -44,7 +44,6 @@
     }
   ],
   "github_activity": [
-    "\u2b50 Starred Marvisak/VIctory",
-    "\ud83d\ude80 Pushed 5 commit(s) to freebooter1052/Adaptive-EvoMDT"
+    "\u2b50 Starred Marvisak/VIctory"
   ]
 }
