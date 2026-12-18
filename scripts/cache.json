@@ -7,7 +7,7 @@
           "acSubmissionNum": [
             {
               "difficulty": "All",
-              "count": 262
+              "count": 263
             },
             {
               "difficulty": "Easy",
@@ -19,7 +19,7 @@
             },
             {
               "difficulty": "Hard",
-              "count": 4
+              "count": 5
             }
           ]
         }
@@ -44,6 +44,7 @@
     }
   ],
   "github_activity": [
+    "\u2b50 Starred priyankavergadia/fde-cookbook",
     "\u2b50 Starred Marvisak/VIctory"
   ]
 }

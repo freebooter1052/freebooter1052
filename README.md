@@ -41,6 +41,7 @@
 
 ## ⚡ Recent GitHub Activity
 <!--START:ACTIVITY-->
+- ⭐ Starred priyankavergadia/fde-cookbook
 - ⭐ Starred Marvisak/VIctory
 <!--END:ACTIVITY-->
 
