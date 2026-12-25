@@ -41,7 +41,7 @@
 
 ## ⚡ Recent GitHub Activity
 <!--START:ACTIVITY-->
-- ⭐ Starred kushagrasinghx/BitChord
+- ⭐ Starred TeamBitChord/BitChord
 - ⭐ Starred priyankavergadia/fde-cookbook
 - ⭐ Starred Marvisak/VIctory
 <!--END:ACTIVITY-->
