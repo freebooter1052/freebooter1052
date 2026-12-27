@@ -43,7 +43,6 @@
 <!--START:ACTIVITY-->
 - ⭐ Starred TeamBitChord/BitChord
 - ⭐ Starred priyankavergadia/fde-cookbook
-- ⭐ Starred Marvisak/VIctory
 <!--END:ACTIVITY-->
 
 ## 🛠️ Tech Stack
