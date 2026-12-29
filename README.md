@@ -41,9 +41,11 @@
 
 ## ⚡ Recent GitHub Activity
 <!--START:ACTIVITY-->
+- 🎉 Created branch freebooter1052/Adaptive-EvoMDT
+- 🎉 Created branch freebooter1052/learn2win
+- 🔀 Merged PR in freebooter1052/Adaptive-EvoMDT
 - 🔀 Opened PR in freebooter1052/Adaptive-EvoMDT
 - ⭐ Starred TeamBitChord/BitChord
-- ⭐ Starred priyankavergadia/fde-cookbook
 <!--END:ACTIVITY-->
 
 ## 🛠️ Tech Stack
