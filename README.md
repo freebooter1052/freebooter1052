@@ -41,11 +41,11 @@
 
 ## ⚡ Recent GitHub Activity
 <!--START:ACTIVITY-->
+- 🚀 Pushed 1 commit(s) to freebooter1052/learn2win
+- 🚀 Pushed 1 commit(s) to freebooter1052/Adaptive-EvoMDT
 - 🎉 Created branch freebooter1052/Adaptive-EvoMDT
 - 🎉 Created branch freebooter1052/learn2win
 - 🔀 Merged PR in freebooter1052/Adaptive-EvoMDT
-- 🔀 Opened PR in freebooter1052/Adaptive-EvoMDT
-- ⭐ Starred TeamBitChord/BitChord
 <!--END:ACTIVITY-->
 
 ## 🛠️ Tech Stack
